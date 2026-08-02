@@ -263,7 +263,7 @@
       <div class="page-header">
         <p class="page-label">Legal</p>
         <h1>Privacy Policy</h1>
-        <p class="page-subtitle">Last updated: July 2026</p>
+        <p class="page-subtitle">Last updated: August 2026</p>
       </div>
 
       <p>RytDait ("we", "us", or "our") is committed to protecting your personal information. This Privacy Policy explains what data we collect, how we use and store it, and your rights as a user.</p>
@@ -273,20 +273,21 @@
       <p>We collect the following categories of information when you use RytDait:</p>
       <ul>
         <li><strong style="color:var(--white-90);">Account credentials:</strong> phone number or email address used for authentication via Firebase</li>
-        <li><strong style="color:var(--white-90);">Health profile:</strong> name, age, gender, weight, height, health conditions, food allergies, dietary restrictions, and fitness goals — provided by you to personalise meal plans</li>
+        <li><strong style="color:var(--white-90);">Health profile:</strong> name, age, gender, weight, height, activity level, target weight, health conditions, food allergies, diet type, cuisine preference, and fitness goals — provided by you to personalise meal plans</li>
         <li><strong style="color:var(--white-90);">Meal &amp; usage data:</strong> meal logs, cuisine preferences, streak history, and in-app activity</li>
         <li><strong style="color:var(--white-90);">Device information:</strong> device identifier used to enforce single-device session security</li>
         <li><strong style="color:var(--white-90);">Purchase data:</strong> subscription status and original transaction identifiers from Apple IAP (we do not store full payment card details)</li>
+        <li><strong style="color:var(--white-90);">AI data-sharing consent:</strong> whether you agreed in-app to share limited diet-profile details with our AI processing partners for meal planning</li>
       </ul>
 
       <h2>2. How We Use Your Information</h2>
       <ul>
-        <li>Generate and refresh personalised 7-day meal plans on our backend servers (using third-party AI providers — see Section 4)</li>
+        <li>Generate and refresh personalised 7-day meal plans on our backend servers (using third-party AI providers — see Section 4), only after you give in-app permission</li>
         <li>Track nutrition progress, habit streaks, and plan history</li>
         <li>Personalise meal suggestions using dietary preferences, goals, and conditions you choose to share (for planning only — not medical advice)</li>
         <li>Manage your subscription, billing status, and access tier</li>
         <li>Send meal reminders and streak notifications (only with your permission)</li>
-        <li>Improve the accuracy and quality of our AI meal planning models</li>
+        <li>Improve the accuracy and quality of meal plans generated for you in RytDait</li>
         <li>Comply with legal obligations</li>
       </ul>
 
@@ -300,14 +301,29 @@
       </ul>
 
       <h2>4. Third-Party Services</h2>
-      <p>We use the following third-party services that may process your data:</p>
+      <p>We use the following third-party services that may process your data. Any third party that receives user data from us is required to protect it with protections that are the same as or equal to those described in this Privacy Policy and required by applicable App Store guidelines.</p>
       <ul>
         <li><strong style="color:var(--white-90);">Firebase Authentication</strong> (Google LLC) — manages user login; subject to Google's Privacy Policy</li>
         <li><strong style="color:var(--white-90);">Local device notifications</strong> — meal reminders and streak alerts are scheduled on your device (not remote push / FCM); they require your notification permission</li>
         <li><strong style="color:var(--white-90);">Apple In-App Purchase</strong> — processes subscription payments on iOS; Apple receives purchase data as required for billing verification</li>
         <li><strong style="color:var(--white-90);">Google Play Billing</strong> — processes subscription payments on Android; Google receives purchase data as required for billing verification</li>
-        <li><strong style="color:var(--white-90);">AI / LLM providers</strong> (OpenAI and Anthropic) — meal plans are generated on our servers only; the app never contacts AI providers directly. We send diet-related profile data (e.g. age, weight, health conditions, allergies, goals, cuisine, and meal preferences) to generate plans. We do <strong style="color:var(--white-90);">not</strong> send your name, email, phone number, or account identifiers to AI providers</li>
+        <li><strong style="color:var(--white-90);">AI / LLM providers</strong> (OpenAI and Anthropic) — see Section 4A below</li>
       </ul>
+
+      <h2>4A. Third-Party AI for Meal Planning</h2>
+      <p>To create your unique meal plan in RytDait, our servers send limited diet-profile details to AI processing partners <strong style="color:var(--white-90);">OpenAI</strong> and <strong style="color:var(--white-90);">Anthropic</strong>. The mobile app never contacts these providers directly. They help generate plan content for RytDait; you do not chat with them in the app.</p>
+      <p><strong style="color:var(--white-90);">What we send to AI providers</strong> (only after you tap Agree in the app):</p>
+      <ul>
+        <li>Age and gender</li>
+        <li>Height, weight, and target weight</li>
+        <li>Activity level and fitness goals</li>
+        <li>Health conditions and allergens</li>
+        <li>Diet type and cuisine preference</li>
+        <li>Derived calorie and macro targets calculated on our servers from that profile</li>
+      </ul>
+      <p>We do <strong style="color:var(--white-90);">not</strong> send your name, email address, phone number, or account identifiers to OpenAI or Anthropic.</p>
+      <p><strong style="color:var(--white-90);">Permission:</strong> Before any such sharing, the app shows a disclosure that lists what data is sent and who receives it, and asks for your explicit permission. If you do not agree, we will not send this data to AI providers and we cannot create or refresh an AI-generated meal plan for you. You can agree later from the Meal Plan screen.</p>
+      <p>This data is used only to generate and improve meal plans inside RytDait. It is not used for advertising or sold to third parties.</p>
 
       <div class="info-block">
         <h2>5. Your Rights</h2>
@@ -318,6 +334,7 @@
           <li><strong style="color:var(--white-90);">Deletion:</strong> permanently delete your account and all associated data via Settings → My Account → Delete Account; deletion is processed immediately. Inactive accounts (no app activity for 90 days) are automatically deleted with their associated data</li>
           <li><strong style="color:var(--white-90);">Data export:</strong> request a copy of your data by emailing admin@rytdait.com</li>
           <li><strong style="color:var(--white-90);">Notification opt-out:</strong> disable notifications at any time in your device settings</li>
+          <li><strong style="color:var(--white-90);">Withdraw AI sharing consent:</strong> email admin@rytdait.com to withdraw permission for sharing diet-profile data with OpenAI/Anthropic, or delete your account in-app. After withdrawal, we will not send further profile data to those providers for meal planning</li>
         </ul>
       </div>
 
