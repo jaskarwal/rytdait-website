@@ -264,6 +264,12 @@
     .appstore-btn-text { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.2; }
     .appstore-btn-text .small { font-size: 10px; font-weight: 500; opacity: 0.65; text-transform: uppercase; letter-spacing: 0.5px; }
     .appstore-btn-text .big { font-size: 15px; font-weight: 700; }
+    .download-btns {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
 
     /* ─── Footer ─── */
     footer {
@@ -328,7 +334,7 @@
       <a href="/">Home</a>
       <a href="/#features">Features</a>
       <a href="/privacy.html">Privacy</a>
-      <a class="nav-cta" href="https://apps.apple.com/us/app/rytdait-ai-meal-planner/id6780612800" target="_blank" rel="noopener">Download</a>
+      <a class="nav-cta" href="/#download">Download</a>
     </div>
   </nav>
 
@@ -375,7 +381,9 @@
 
       <div class="faq-item">
         <h3>How do I cancel my subscription?</h3>
-        <p>Subscriptions are managed through the App Store. Go to <strong>Settings → Apple ID → Subscriptions → RytDait → Cancel Subscription</strong>. You'll retain access until the end of the current billing period.</p>
+        <p>Subscriptions are billed by Apple or Google, not by RytDait.</p>
+        <p><strong>iOS:</strong> Settings → Apple ID → Subscriptions → RytDait → Cancel Subscription.</p>
+        <p><strong>Android:</strong> Google Play → Profile → Payments &amp; subscriptions → Subscriptions → RytDait → Cancel. You'll retain access until the end of the current billing period.</p>
       </div>
 
       <div class="faq-item">
@@ -400,26 +408,40 @@
 
       <div class="faq-item">
         <h3>I subscribed but premium features aren't unlocked</h3>
-        <p>Try restoring your purchases: go to <strong>Settings → Subscription</strong> in the app and tap "Restore Purchases". If the issue persists after 5 minutes, contact us with your Apple ID email.</p>
+        <p>Try restoring your purchases: go to <strong>Settings → Subscription</strong> in the app and tap "Restore Purchases". If the issue persists after 5 minutes, contact us with the email on your Apple ID or Google Play account.</p>
       </div>
     </div>
 
     <!-- Download card -->
     <div class="download-card">
       <h2>Get RytDait</h2>
-      <p>Eat well at home or on the road. iOS now · Android coming soon.</p>
-      <p style="margin-top:12px;margin-bottom:0;font-size:13px;"><a href="/#waitlist" style="color:var(--teal-glow);text-decoration:none;">Join the list</a> for Android launch updates.</p>
-      <a class="appstore-btn" href="https://apps.apple.com/us/app/rytdait-ai-meal-planner/id6780612800" target="_blank" rel="noopener" aria-label="Download on the App Store">
-        <svg class="appstore-icon" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect width="28" height="28" rx="6" fill="#0B333F"/>
-          <path d="M14 5.5C14 5.5 11.2 5.6 9.3 8.3C8.1 10.1 8.4 12.5 8.4 12.5C8.4 12.5 10.4 12.6 11.9 10.7C13.3 8.9 14 5.5 14 5.5Z" fill="white"/>
-          <path d="M18.2 22.5H9.8C8.6 22.5 8 21.9 8 21.7C7.5 20.4 7 16.8 9.1 14.2C10.1 13 11.4 12.4 13 12.4C14 12.4 14.8 12.8 15.5 12.8C16.2 12.8 17 12.4 18.2 12.4C19.6 12.4 20.8 13 21.7 14.1C20 15.3 19 17 19 19C19 20.6 19.7 22 20.9 22.9C20.2 22.6 19.3 22.5 18.2 22.5Z" fill="white"/>
-        </svg>
-        <div class="appstore-btn-text">
-          <span class="small">Download on the</span>
-          <span class="big">App Store</span>
-        </div>
-      </a>
+      <p>Eat well at home or on the road. Available on iOS and Android.</p>
+      <div class="download-btns">
+        <a class="appstore-btn" href="https://apps.apple.com/us/app/rytdait-ai-meal-planner/id6780612800" target="_blank" rel="noopener" aria-label="Download on the App Store">
+          <svg class="appstore-icon" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="6" fill="#0B333F"/>
+            <path d="M14 5.5C14 5.5 11.2 5.6 9.3 8.3C8.1 10.1 8.4 12.5 8.4 12.5C8.4 12.5 10.4 12.6 11.9 10.7C13.3 8.9 14 5.5 14 5.5Z" fill="white"/>
+            <path d="M18.2 22.5H9.8C8.6 22.5 8 21.9 8 21.7C7.5 20.4 7 16.8 9.1 14.2C10.1 13 11.4 12.4 13 12.4C14 12.4 14.8 12.8 15.5 12.8C16.2 12.8 17 12.4 18.2 12.4C19.6 12.4 20.8 13 21.7 14.1C20 15.3 19 17 19 19C19 20.6 19.7 22 20.9 22.9C20.2 22.6 19.3 22.5 18.2 22.5Z" fill="white"/>
+          </svg>
+          <div class="appstore-btn-text">
+            <span class="small">Download on the</span>
+            <span class="big">App Store</span>
+          </div>
+        </a>
+        <a class="appstore-btn" href="https://play.google.com/store/apps/details?id=com.appDn.rytDait" target="_blank" rel="noopener" aria-label="Get it on Google Play">
+          <svg class="appstore-icon" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="6" fill="#0B333F"/>
+            <path d="M6.5 6.08a1.3 1.3 0 0 0-.5 1.04v13.76c0 .43.19.82.5 1.04l.07.06 7.71-7.71v-.18L6.57 6.02l-.07.06Z" fill="#4FC3F7"/>
+            <path d="M16.85 16.84 14.28 14.27v-.18l2.57-2.57.06.03 3.04 1.73c.87.49.87 1.3 0 1.79l-3.04 1.73-.06.03Z" fill="#FFCA28"/>
+            <path d="M16.91 16.81 14.28 14.18 6.5 21.92c.29.3.76.34 1.29.04l9.12-5.15Z" fill="#F44336"/>
+            <path d="M16.91 11.19 7.79 6.04C7.26 5.74 6.79 5.78 6.5 6.08l7.78 7.78 2.63-2.67Z" fill="#4CAF50"/>
+          </svg>
+          <div class="appstore-btn-text">
+            <span class="small">Get it on</span>
+            <span class="big">Google Play</span>
+          </div>
+        </a>
+      </div>
     </div>
 
   </div>
