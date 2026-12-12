@@ -6,13 +6,19 @@
   <title>RytDait — AI Meal Planner for Home &amp; Travel</title>
   <meta name="description" content="Personalized AI meal plans for your health goals — at home or abroad. Weekly 7-day plans, global cuisines, and streak tracking. Free on iOS and Android.">
   <meta name="keywords" content="AI meal planner, weekly meal plan, healthy eating, travel nutrition, multi cuisine diet, meal prep app">
-  <link rel="canonical" href="https://rytdait.com/">
+  <link rel="canonical" href="https://www.rytdait.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://rytdait.com/">
-  <meta property="og:title" content="RytDait — Eat well anywhere">
-  <meta property="og:description" content="Your week of healthy meals, planned in 60 seconds. AI meal plans for home cooks and travelers who won't compromise on nutrition.">
-  <meta property="og:image" content="https://rytdait.com/app_icon.png">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:site_name" content="RytDait">
+  <meta property="og:url" content="https://www.rytdait.com/">
+  <meta property="og:title" content="RytDait — AI Meal Planner for Home &amp; Travel">
+  <meta property="og:description" content="Personalized 7-day AI meal plans for your health goals, at home or while traveling. Free on iOS and Android.">
+  <meta property="og:image" content="https://www.rytdait.com/app_icon.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RytDait — AI Meal Planner for Home &amp; Travel">
+  <meta name="twitter:description" content="Personalized 7-day AI meal plans for your health goals, at home or while traveling. Free on iOS and Android.">
+  <meta name="twitter:image" content="https://www.rytdait.com/app_icon.png">
+  <link rel="icon" href="/app_icon.png" type="image/png">
   <meta name="theme-color" content="#0B333F">
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -790,6 +796,27 @@
 
     <div class="divider"></div>
 
+    <section class="features" id="faq">
+      <p class="section-label">Questions</p>
+      <h2 class="section-title">What RytDait is</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>What is RytDait?</h3>
+          <p>An AI meal planner for iOS and Android. It builds a personalized 7-day plan — breakfast, lunch, and dinner — from your goals, allergies, and cuisine, at home or while traveling.</p>
+        </div>
+        <div class="feature-card">
+          <h3>How much does it cost?</h3>
+          <p>Free is $0. Premium is $14.99 per month or $139.99 per year. Explorer is $22.99 per month or $234.99 per year and adds more cuisines for travel.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Is this medical advice?</h3>
+          <p>No. RytDait is general meal-planning guidance only. Verify allergens and talk to a healthcare professional for dietary decisions.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
     <!-- Waitlist -->
     <section class="waitlist" id="waitlist">
       <div class="waitlist-card">
@@ -800,7 +827,7 @@
           <input type="email" name="email" placeholder="you@email.com" required autocomplete="email" aria-label="Email address">
           <input type="hidden" name="_subject" value="RytDait waitlist signup">
           <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_next" value="https://rytdait.com/?joined=1">
+          <input type="hidden" name="_next" value="https://www.rytdait.com/?joined=1">
           <button type="submit">Notify me</button>
         </form>
         <p class="waitlist-fine">Unsubscribe anytime · We only email about RytDait</p>
@@ -831,21 +858,69 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "RytDait",
-    "applicationCategory": "LifestyleApplication",
-    "operatingSystem": "iOS, Android",
-    "description": "AI-powered weekly meal plans for your dietary goals at home and while traveling.",
-    "url": "https://rytdait.com",
-    "downloadUrl": "https://apps.apple.com/us/app/rytdait-ai-meal-planner/id6780612800",
-    "sameAs": [
-      "https://play.google.com/store/apps/details?id=com.appDn.rytDait"
-    ],
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "RytDait",
+        "url": "https://www.rytdait.com/",
+        "logo": "https://www.rytdait.com/app_icon.png",
+        "email": "support@rytdait.com",
+        "sameAs": [
+          "https://apps.apple.com/us/app/rytdait-ai-meal-planner/id6780612800",
+          "https://play.google.com/store/apps/details?id=com.appDn.rytDait"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "RytDait",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "iOS, Android",
+        "description": "AI meal planner that builds a personalized 7-day plan from your goals, allergies, and cuisine. For home cooking and travel. Not medical advice.",
+        "url": "https://www.rytdait.com/",
+        "image": "https://www.rytdait.com/app_icon.png",
+        "downloadUrl": "https://apps.apple.com/us/app/rytdait-ai-meal-planner/id6780612800",
+        "installUrl": [
+          "https://apps.apple.com/us/app/rytdait-ai-meal-planner/id6780612800",
+          "https://play.google.com/store/apps/details?id=com.appDn.rytDait"
+        ],
+        "offers": [
+          { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "Premium monthly", "price": "14.99", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "Premium yearly", "price": "139.99", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "Explorer monthly", "price": "22.99", "priceCurrency": "USD" },
+          { "@type": "Offer", "name": "Explorer yearly", "price": "234.99", "priceCurrency": "USD" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is RytDait?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "RytDait is an AI meal planner for iOS and Android. It builds a personalized 7-day plan for breakfast, lunch, and dinner from your goals, allergies, and cuisine, at home or while traveling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does RytDait cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free is $0 and includes a personalized 7-day plan, one cuisine, meal logging, and allergen warnings. Premium is $14.99 per month or $139.99 per year. Explorer is $22.99 per month or $234.99 per year and adds more cuisines for travel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is RytDait medical advice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. RytDait provides general meal-planning guidance only, not medical advice. Verify allergens and talk to a healthcare professional for dietary decisions."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <script>
