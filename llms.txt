@@ -6,7 +6,7 @@ RytDait is made by RytDait. The public site is https://www.rytdait.com/. Support
 
 Plans on the site:
 
-- Free ($0): personalized 7-day meal plan, 1 cuisine, meal logging, streak tracking, weight and wellness check-ins, allergen meal warnings.
+- Free ($0): first 3 days of a personalized 7-day meal plan (days 4–7 with Premium or Explorer), 1 cuisine, meal logging, streak tracking, weight and wellness check-ins, allergen meal warnings.
 - Premium ($14.99/month or $139.99/year): full recipes, ingredients, and videos; meal swaps and daily portion coaching; 2 cuisines and a fresh plan every week; grocery list PDF and restaurant finder; 1 streak freeze each week.
 - Explorer ($22.99/month or $234.99/year): everything in Premium, 5 cuisines for home and travel, switch cuisines when traveling, jump back to saved plans, 2 streak freezes each week.
 
