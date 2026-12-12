@@ -10,11 +10,17 @@ Plans on the site:
 - Premium ($14.99/month or $139.99/year): full recipes, ingredients, and videos; meal swaps and daily portion coaching; 2 cuisines and a fresh plan every week; grocery list PDF and restaurant finder; 1 streak freeze each week.
 - Explorer ($22.99/month or $234.99/year): everything in Premium, 5 cuisines for home and travel, switch cuisines when traveling, jump back to saved plans, 2 streak freezes each week.
 
-Cuisines named on the site include Indian, Mediterranean, Mexican, and Japanese. The app is on the App Store and Google Play.
+Plans come in many cuisines, such as Indian, Mediterranean, Japanese, Mexican, Thai, and Middle Eastern. They fit diets such as vegetarian, vegan, keto, and high-protein, and goals such as weight loss or muscle building. Users can tell the app about their health, and the plan is shaped around it — for example less sugar or less salt. Meals that may contain a listed allergen are flagged. This is general guidance, not medical advice.
+
+The app is on the App Store and Google Play.
 
 ## Pages
 
 - [Home](https://www.rytdait.com/): product summary, plans, and download links
+- [AI meal planner for travelers](https://www.rytdait.com/travel-meal-planner.html): healthy meals in the local cuisine while you travel
+- [Meal plans by cuisine](https://www.rytdait.com/cuisine-meal-plans.html): healthy eating in the cuisine you love
+- [Meal plans by diet type](https://www.rytdait.com/diet-meal-plans.html): vegetarian, vegan, keto, high-protein, and more
+- [Health-friendly meal plans](https://www.rytdait.com/health-friendly-meal-plans.html): plans shaped around your health
 - [Support](https://www.rytdait.com/support.html): help for meal plans, cuisines, subscriptions, and account deletion
 - [Privacy](https://www.rytdait.com/privacy.html): what data the app collects and how to delete it
 - [Terms](https://www.rytdait.com/terms.html): terms of service
